@@ -1,0 +1,48 @@
+// Existing styles...
+
+.ai-assistant-container {
+  max-width: 600px;
+  margin: $spacing-xl auto;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+  padding: $spacing-md;
+}
+
+.chat-log {
+  height: 300px;
+  overflow-y: auto;
+  padding: $spacing-sm;
+  background-color: lighten($color-bg, 3%);
+  border-radius: 4px;
+  margin-bottom: $spacing-sm;
+}
+
+.chat-message {
+  margin-bottom: $spacing-sm;
+  padding: $spacing-xs $spacing-sm;
+  border-radius: 18px;
+  display: inline-block;
+  max-width: 80%;
+  clear: both;
+}
+
+.user-message {
+  background-color: $color-primary;
+  color: #fff;
+  float: right;
+}
+
+.assistant-message {
+  background-color: #e0e0e0;
+  color: $color-text;
+  float: left;
+}
+
+.chat-form {
+  display: flex;
+  gap: $spacing-sm;
+  
+  input {
+    flex-grow: 1;
+  }
+}

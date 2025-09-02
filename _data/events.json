@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Community Potluck",
+    "date": "2025-09-15T18:00:00",
+    "category": "Community",
+    "status": "Confirmed",
+    "description": "Join us for our monthly community potluck at the Kyburz Community Hall. Bring a dish to share!",
+    "location": "Kyburz Community Hall",
+    "contact": "Jane Doe"
+  },
+  {
+    "id": 2,
+    "title": "Trail Cleanup Day",
+    "date": "2025-09-20T09:00:00",
+    "category": "Nature",
+    "status": "Confirmed",
+    "description": "Help keep our local trails beautiful and safe. Meet at the trailhead with work gloves.",
+    "location": "El Dorado Trailhead",
+    "contact": "John Smith"
+  },
+  {
+    "id": 3,
+    "title": "Road Conditions Meeting",
+    "date": "2025-10-05T19:00:00",
+    "category": "Government",
+    "status": "Confirmed",
+    "description": "Discuss upcoming road maintenance plans for the winter season.",
+    "location": "Kyburz Community Center",
+    "contact": "Town Council"
+  }
+]

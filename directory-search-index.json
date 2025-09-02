@@ -1,0 +1,14 @@
+---
+layout: none
+permalink: /directory-search-index.json
+---
+[
+  {% for item in site.data.directory %}
+    {
+      "name": {{ item.name | jsonify }},
+      "category": {{ item.category | jsonify }},
+      "phone": {{ item.phone | jsonify }},
+      "notes": {{ item.notes | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+  {% endfor %}
+]

@@ -1,0 +1,52 @@
+[
+  
+    {
+      "name": "El Dorado County Sheriff's Office",
+      "category": "Emergency",
+      "phone": "tel:5306216600",
+      "notes": "Non-emergency line. For emergencies, always dial 911."
+    },
+  
+    {
+      "name": "Kyburz Propane & Heating",
+      "category": "Home & Utilities",
+      "phone": "tel:5301234567",
+      "notes": "Available for propane delivery and furnace service."
+    },
+  
+    {
+      "name": "Silver Fork Elementary Elementary School",
+      "category": "Government & School",
+      "phone": "tel:(530) 293-3163",
+      "notes": "Contact for school information and enrollment."
+    },
+  
+    {
+      "name": "Kyburz Lodge",
+      "category": "Food & Lodging",
+      "phone": "tel:(530) 293-3172",
+      "notes": "Restaurant, bar, and lodging. Check hours before visiting."
+    },
+  
+    {
+      "name": "Silver Fork Store",
+      "category": "Shopping",
+      "phone": "tel:5306597258",
+      "notes": "Small local market for groceries, snacks, and essentials."
+    },
+  
+    {
+      "name": "Silver Fork River Trail",
+      "category": "Recreation",
+      "phone": "tel:5306442349",
+      "notes": "Contact the Eldorado National Forest Service for trail information."
+    },
+  
+    {
+      "name": "U.S. Postal Service",
+      "category": "Government & School",
+      "phone": "tel:5306597262",
+      "notes": "Post office for mail services and packages."
+    }
+  
+]

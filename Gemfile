@@ -1,0 +1,10 @@
+source "https://rubygems.org"
+
+gem "jekyll"
+gem "jekyll-feed"
+gem "jekyll-seo-tag"
+gem "tzinfo"
+gem "tzinfo-data"
+gem "minima"
+gem "webrick"
+gem "kramdown-parser-gfm"

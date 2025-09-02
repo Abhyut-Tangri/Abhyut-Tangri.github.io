@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "topic": "Road Conditions",
+    "question": "Are the roads clear on Highway 50 this weekend?",
+    "answer": "As of Friday evening, Highway 50 is clear. Check Caltrans for the latest updates."
+  },
+  {
+    "id": 2,
+    "topic": "Gardening",
+    "question": "What is the best time to plant fall vegetables in Kyburz?",
+    "answer": "Late August to early September is ideal for planting cold-hardy vegetables like kale and spinach."
+  }
+]

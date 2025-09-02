@@ -1,0 +1,15 @@
+<div class="card event-card filterable-item" data-date="{{ event.date }}" data-category="{{ event.category | downcase }}">
+  <div class="event-image-container">
+    <img src="https://via.placeholder.com/200x150.png?text={{ event.title | uri_escape }}" alt="Placeholder image for {{ event.title }}" width="200" height="150" loading="lazy">
+  </div>
+  <div class="event-details">
+    <h3>{{ event.title }}</h3>
+    <p class="event-date">
+      <time datetime="{{ event.date | date: "%Y-%m-%d" }}">{{ event.date | date: "%B %d, %Y" }}</time>
+      at {{ event.date | date: "%-I:%M %p" }}
+    </p>
+    <p class="event-location">{{ event.location }}</p>
+    <p class="event-description">{{ event.description }}</p>
+    <a href="data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0APRODID:-//kyburz.community//NONSGML v1.0//EN%0ABEGIN:VEVENT%0AUID:{{ event.id }}%0ASUMMARY:{{ event.title | uri_escape }}%0ADTSTART:{{ event.date | date: "%Y%m%dT%H%M%S" }}%0AURL:{{ site.url | append: page.url | uri_escape }}%0AEND:VEVENT%0AEND:VCALENDAR" download="event-{{ event.id }}.ics" class="button secondary-button">Add to Calendar</a>
+  </div>
+</div>

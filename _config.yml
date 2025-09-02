@@ -1,0 +1,37 @@
+title: Kyburz Community
+email: abhyuttangri@gmail.com
+description: >-
+  A website for the community of Kyburz, California, designed to connect residents and newcomers with local events, resources, and discussion.
+baseurl: ""
+url: "https://Abhyut-Tangri.github.io"
+github_username: "Abhyut-Tangri"
+
+# Site-wide variables
+author: "Kyburz Community"
+language: "en"
+timezone: America/Los_Angeles
+
+# Build settings
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Collections
+collections:
+  events:
+    output: false
+  directory:
+    output: false
+  questions:
+    output: false
+  
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
